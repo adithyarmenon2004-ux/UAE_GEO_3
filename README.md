@@ -1,1 +1,5 @@
-# UAE_GEO_3
+# UAE Consumer Intelligence Dashboard
+
+## Run locally
+pip install -r requirements.txt
+streamlit run app.py
